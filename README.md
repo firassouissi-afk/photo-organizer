@@ -25,6 +25,8 @@ python main.py ./photos
 python main.py ./photos --execute
 ```
 
+The preview prints paths such as `2024/07/holiday.jpg`. Files lacking EXIF capture dates are left in place.
+
 ## How it works
 
 Pillow reads the EXIF capture time. Images without a valid capture date are skipped rather than assigned a guessed date.
@@ -32,8 +34,10 @@ Pillow reads the EXIF capture time. Images without a valid capture date are skip
 ## Project structure
 
 ```text
-main.py
-tests/
+11-photo-organizer/
+├── main.py
+└── tests/
+    └── test_photo_organizer.py
 ```
 
 ## Running the tests
